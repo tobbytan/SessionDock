@@ -2,6 +2,8 @@
 
 [English](README.md) | **简体中文**
 
+按工程路径归类 Codex 与 Claude Code 会话，并一键恢复/打开对应工具的桌面小工具，支持 Windows、WSL 和 Linux。
+
 - 技术栈：Go 1.26+、Wails 3（v3.1.0）、Vue 3 + TypeScript + Vite、纯 Go SQLite（`modernc.org/sqlite`）
 - 支持平台：Windows（主平台）、Linux（含 WSLg，CGO-free `purego` 构建）；暂不支持 macOS
 
