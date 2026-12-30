@@ -1,0 +1,15 @@
+# Build outputs
+.task
+.wails
+bin
+frontend/dist
+frontend/node_modules
+
+# Local tooling / OS files
+.claude
+.DS_Store
+Thumbs.db
+
+# Temp / generated previews
+*.tmp
+*.log

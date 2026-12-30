@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=SessionDock
+Comment=A SessionDock application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/sessiondock.exe %u
+Terminal=false
+Type=Application
+Icon=sessiondock.exe
+Categories=Utility;
+StartupWMClass=sessiondock.exe
+
+ 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="SessionDock logo: path tree grouping sessions">
+  <defs>
+    <linearGradient id="gB-bg" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="140" y2="150">
+      <stop offset="0" stop-color="#13233a"/>
+      <stop offset="1" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="gB-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10b5a3"/>
+      <stop offset="1" stop-color="#2f7bf2"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="36" fill="url(#gB-bg)"/>
+  <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- project path spine (enlarged for small-size legibility) -->
+  <path d="M36 43V121" fill="none" stroke="#7089a5" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M36 53H56M36 87H56M36 121H56" fill="none" stroke="#7089a5" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="36" cy="34" r="10" fill="url(#gB-ring)"/>
+
+  <!-- grouped sessions -->
+  <rect x="56" y="40" width="84" height="26" rx="13" fill="#19b394"/>
+  <rect x="72" y="49.5" width="46" height="7" rx="3.5" fill="#08262a" opacity="0.35"/>
+
+  <rect x="56" y="74" width="64" height="26" rx="13" fill="#e08a62"/>
+  <rect x="72" y="83.5" width="30" height="7" rx="3.5" fill="#4a2315" opacity="0.32"/>
+
+  <rect x="56" y="108" width="76" height="26" rx="13" fill="#e6edf3" opacity="0.88"/>
+  <rect x="72" y="117.5" width="36" height="7" rx="3.5" fill="#0b1320" opacity="0.25"/>
+</svg>

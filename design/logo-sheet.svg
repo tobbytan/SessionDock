@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="SessionDock logo drafts">
+  <defs>
+    <linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="14" y1="10" x2="148" y2="152">
+      <stop offset="0" stop-color="#10b5a3"/>
+      <stop offset="0.55" stop-color="#1ea7dd"/>
+      <stop offset="1" stop-color="#2f7bf2"/>
+    </linearGradient>
+    <linearGradient id="gB-bg" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="140" y2="150">
+      <stop offset="0" stop-color="#13233a"/>
+      <stop offset="1" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="gB-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10b5a3"/>
+      <stop offset="1" stop-color="#2f7bf2"/>
+    </linearGradient>
+    <linearGradient id="gC-bg" gradientUnits="userSpaceOnUse" x1="18" y1="8" x2="146" y2="154">
+      <stop offset="0" stop-color="#171d33"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="gC-s" gradientUnits="userSpaceOnUse" x1="118" y1="42" x2="46" y2="124">
+      <stop offset="0" stop-color="#19b394"/>
+      <stop offset="0.52" stop-color="#3d9be9"/>
+      <stop offset="1" stop-color="#e08a62"/>
+    </linearGradient>
+
+    <!-- A: Path Prompt -->
+    <g id="iconA">
+      <rect width="160" height="160" rx="36" fill="url(#gA)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+      <path d="M32 55a11 11 0 0 1 11-11h20a9 9 0 0 1 6.4 2.7L77 54h40a11 11 0 0 1 11 11v45a11 11 0 0 1-11 11H43a11 11 0 0 1-11-11V55z" fill="#ffffff"/>
+      <path d="M57 73l18 14-18 14" fill="none" stroke="url(#gA)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M86 101h20" fill="none" stroke="url(#gA)" stroke-width="10" stroke-linecap="round"/>
+    </g>
+
+    <!-- B: Grouped Sessions -->
+    <g id="iconB">
+      <rect width="160" height="160" rx="36" fill="url(#gB-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+      <path d="M36 43V121" fill="none" stroke="#7089a5" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M36 53H56M36 87H56M36 121H56" fill="none" stroke="#7089a5" stroke-width="6.5" stroke-linecap="round"/>
+      <circle cx="36" cy="34" r="10" fill="url(#gB-ring)"/>
+      <rect x="56" y="40" width="84" height="26" rx="13" fill="#19b394"/>
+      <rect x="72" y="49.5" width="46" height="7" rx="3.5" fill="#08262a" opacity="0.35"/>
+      <rect x="56" y="74" width="64" height="26" rx="13" fill="#e08a62"/>
+      <rect x="72" y="83.5" width="30" height="7" rx="3.5" fill="#4a2315" opacity="0.32"/>
+      <rect x="56" y="108" width="76" height="26" rx="13" fill="#e6edf3" opacity="0.88"/>
+      <rect x="72" y="117.5" width="36" height="7" rx="3.5" fill="#0b1320" opacity="0.25"/>
+    </g>
+
+    <!-- C: Resume S -->
+    <g id="iconC">
+      <rect width="160" height="160" rx="36" fill="url(#gC-bg)"/>
+      <rect x="1.5" y="1.5" width="157" height="157" rx="34.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+      <path d="M113 51C102 35 78 33 64 44C50 55 55 73 79 80C103 87 112 103 98 117C86 129 60 127 47 112"
+            fill="none" stroke="url(#gC-s)" stroke-width="15" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0b0f15"/>
+  <text x="40" y="46" fill="#e6edf3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">SessionDock · Logo Drafts</text>
+  <text x="40" y="70" fill="#7d8896" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13">按工程路径归类 Codex / Claude Code 会话 · 3 concepts</text>
+
+  <!-- Panel A -->
+  <g transform="translate(40,96)">
+    <rect width="380" height="504" rx="20" fill="#11151c" stroke="#232b36"/>
+    <text x="24" y="36" fill="#8ab4f8" font-family="Cascadia Code, Consolas, monospace" font-size="12">A</text>
+    <text x="46" y="36" fill="#e6edf3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="650">Path Prompt</text>
+    <use href="#iconA" transform="translate(110,56)"/>
+    <text x="24" y="252" fill="#a8b3c1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13">文件夹 + 终端提示符</text>
+    <text x="24" y="272" fill="#6e7b8c" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5">工程路径即入口，打开即继续会话；延续现有品牌色。</text>
+    <g transform="translate(24,300)">
+      <rect width="332" height="76" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">小型表现</text>
+      <use href="#iconA" transform="translate(12,28) scale(0.28)"/>
+      <use href="#iconA" transform="translate(72,32) scale(0.22)"/>
+      <use href="#iconA" transform="translate(124,38) scale(0.165)"/>
+      <use href="#iconA" transform="translate(164,44) scale(0.11)"/>
+      <text x="210" y="49" fill="#7d8896" font-family="Segoe UI, sans-serif" font-size="11">48 / 36 / 26 / 18 px</text>
+    </g>
+    <g transform="translate(24,394)">
+      <rect width="332" height="78" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">配色</text>
+      <circle cx="28" cy="44" r="10" fill="#10b5a3"/><text x="44" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#10B5A3</text>
+      <circle cx="128" cy="44" r="10" fill="#1ea7dd"/><text x="144" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#1EA7DD</text>
+      <circle cx="228" cy="44" r="10" fill="#2f7bf2"/><text x="244" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#2F7BF2</text>
+      <text x="12" y="68" fill="#5c6674" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="10.5">推荐度 ★★★　辨识度最高，和现有顶栏图标最接近</text>
+    </g>
+  </g>
+
+  <!-- Panel B -->
+  <g transform="translate(450,96)">
+    <rect width="380" height="504" rx="20" fill="#11151c" stroke="#232b36"/>
+    <text x="24" y="36" fill="#8ab4f8" font-family="Cascadia Code, Consolas, monospace" font-size="12">B</text>
+    <text x="46" y="36" fill="#e6edf3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="650">Grouped Sessions</text>
+    <use href="#iconB" transform="translate(110,56)"/>
+    <text x="24" y="252" fill="#a8b3c1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13">路径树 + 多条会话</text>
+    <text x="24" y="272" fill="#6e7b8c" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5">一个工程路径下挂着 Codex（青）、Claude（橙）多个会话。</text>
+    <g transform="translate(24,300)">
+      <rect width="332" height="76" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">小型表现</text>
+      <use href="#iconB" transform="translate(12,28) scale(0.28)"/>
+      <use href="#iconB" transform="translate(72,32) scale(0.22)"/>
+      <use href="#iconB" transform="translate(124,38) scale(0.165)"/>
+      <use href="#iconB" transform="translate(164,44) scale(0.11)"/>
+      <text x="210" y="49" fill="#7d8896" font-family="Segoe UI, sans-serif" font-size="11">48 / 36 / 26 / 18 px</text>
+    </g>
+    <g transform="translate(24,394)">
+      <rect width="332" height="78" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">配色</text>
+      <circle cx="28" cy="44" r="10" fill="#19b394"/><text x="44" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#19B394</text>
+      <circle cx="128" cy="44" r="10" fill="#e08a62"/><text x="144" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#E08A62</text>
+      <circle cx="228" cy="44" r="10" fill="#e6edf3"/><text x="244" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#E6EDF3</text>
+      <text x="12" y="68" fill="#5c6674" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="10.5">推荐度 ★★☆　语义最准确（按路径归类），小尺寸稍复杂</text>
+    </g>
+  </g>
+
+  <!-- Panel C -->
+  <g transform="translate(860,96)">
+    <rect width="380" height="504" rx="20" fill="#11151c" stroke="#232b36"/>
+    <text x="24" y="36" fill="#8ab4f8" font-family="Cascadia Code, Consolas, monospace" font-size="12">C</text>
+    <text x="46" y="36" fill="#e6edf3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="650">Resume S</text>
+    <use href="#iconC" transform="translate(110,56)"/>
+    <text x="24" y="252" fill="#a8b3c1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13">流动的 S 字母</text>
+    <text x="24" y="272" fill="#6e7b8c" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5">SessionDock 首字母，青→蓝→橙渐变串联两个工具。</text>
+    <g transform="translate(24,300)">
+      <rect width="332" height="76" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">小型表现</text>
+      <use href="#iconC" transform="translate(12,28) scale(0.28)"/>
+      <use href="#iconC" transform="translate(72,32) scale(0.22)"/>
+      <use href="#iconC" transform="translate(124,38) scale(0.165)"/>
+      <use href="#iconC" transform="translate(164,44) scale(0.11)"/>
+      <text x="210" y="49" fill="#7d8896" font-family="Segoe UI, sans-serif" font-size="11">48 / 36 / 26 / 18 px</text>
+    </g>
+    <g transform="translate(24,394)">
+      <rect width="332" height="78" rx="12" fill="#0d1117" stroke="#1e2630"/>
+      <text x="12" y="18" fill="#6e7b8c" font-family="Segoe UI, sans-serif" font-size="10.5">配色</text>
+      <circle cx="28" cy="44" r="10" fill="#19b394"/><text x="44" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#19B394</text>
+      <circle cx="128" cy="44" r="10" fill="#3d9be9"/><text x="144" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#3D9BE9</text>
+      <circle cx="228" cy="44" r="10" fill="#e08a62"/><text x="244" y="48" fill="#a8b3c1" font-family="Cascadia Code, monospace" font-size="11">#E08A62</text>
+      <text x="12" y="68" fill="#5c6674" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="10.5">推荐度 ★★☆　品牌感强，但「会话归类」语义较弱</text>
+    </g>
+  </g>
+</svg>
